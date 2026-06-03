@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language_change_app</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <!-- header section start -->
+     <nav>
+        <div class="logo">
+            <img src="" alt="">
+        </div>
+        <ul>
+            <li><a href="">Overview</a></li>
+            <li><a href="">Key Featrue</a></li>
+            <li><a href="">Products</a></li>
+            <li><a href="">Aminities</a></li>
+            <li><a href="">Location Map</a></li>
+            <li><a href="">Floor Plans</a></li>
+            <li><a href="">Gallery</a></li>
+            <li><a href="">Pricelist</a></li>
+            <li><a href="">Walkthrough</a></li>
+            <li><a href="">FAQ</a></li>
+            <li></li>
+        </ul>
+        <div id="fetchData"></div>
+     </nav>
+    <!-- nav section end -->
+    <!-- main body section start -->
+    <div class="banner">
+        <img src="images/banner.jpg" alt="">
+    </div>
+    <script>
+        function loadGoogleTranslate() {
+          new google.translate.TranslateElement('fetchData');
+        }
+      </script>
+      <script src="https://translate.google.com/translate_a/element.js?cb=loadGoogleTranslate"></script>
+</body>
+</html>
